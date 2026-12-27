@@ -5,7 +5,7 @@
 1. ZPM (latest release)
 
 ```
-zpm "install isc-codetidy"
+zpm "install isc.codetidy"
 ```
 
 2. Clone `main` (latest, as yet unreleased version)
